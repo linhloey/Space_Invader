@@ -1,0 +1,462 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "StartScreen",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "imgBackground",
+            "Y": -22,
+            "Width": 240,
+            "Height": 360,
+            "RelativeFilename": "bg_start.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btnStart",
+            "X": 33,
+            "Y": 250,
+            "Width": 175,
+            "Height": 50,
+            "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_pressed.png",
+            "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_normal.png",
+            "TextId": "__SingleUse_SUY1",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0",
+            "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\small_round_normal.json"
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnStart"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "GameScreen"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "GameScreen",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "imgGameScreen",
+            "Width": 240,
+            "Height": 347,
+            "RelativeFilename": "bg_game.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtScore",
+            "X": 8,
+            "Y": 8,
+            "Width": 130,
+            "Height": 26,
+            "TextId": "__SingleUse_SKAJ",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_7W9I",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "Container",
+            "Name": "cntLives",
+            "X": 154,
+            "Y": 5,
+            "Width": 86,
+            "Height": 32,
+            "Components": [
+              {
+                "Type": "Image",
+                "Name": "heart1",
+                "Y": -2,
+                "Width": 35,
+                "Height": 35,
+                "RelativeFilename": "heart.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "heart2",
+                "X": 26,
+                "Y": -2,
+                "Width": 35,
+                "Height": 35,
+                "RelativeFilename": "heart.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "heart3",
+                "X": 52,
+                "Y": -2,
+                "Width": 35,
+                "Height": 35,
+                "RelativeFilename": "heart.png"
+              }
+            ]
+          },
+          {
+            "Type": "Image",
+            "Name": "imgPlayer",
+            "X": 100,
+            "Y": 277,
+            "Width": 40,
+            "Height": 35,
+            "RelativeFilename": "ship.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imgLaser",
+            "X": 103,
+            "Y": 241,
+            "Width": 32,
+            "Height": 32,
+            "RelativeFilename": "bullet-double.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imgBombRed",
+            "X": 71,
+            "Y": 140,
+            "Width": 20,
+            "Height": 20,
+            "RelativeFilename": "enemy-bullet-red.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imgBombYellow",
+            "X": 132,
+            "Y": 160,
+            "Width": 17,
+            "Height": 17,
+            "RelativeFilename": "enemy-bullet-yellow.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imgBoss",
+            "X": -60,
+            "Y": 50,
+            "Width": 100,
+            "Height": 75,
+            "Visible": false,
+            "RelativeFilename": "boss.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "imgBombBoss",
+            "X": -24,
+            "Y": 125,
+            "Width": 28,
+            "Height": 28,
+            "Visible": false,
+            "RelativeFilename": "enemy-bullet-green.png"
+          },
+          {
+            "Type": "Container",
+            "Name": "cntAliens",
+            "X": 50,
+            "Y": 50,
+            "Width": 140,
+            "Height": 80,
+            "Components": [
+              {
+                "Type": "Image",
+                "Name": "alienYellow1",
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow2",
+                "X": 40,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow3",
+                "X": 80,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow4",
+                "X": 120,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienRed1",
+                "X": 20,
+                "Y": 30,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-red-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienRed2",
+                "X": 60,
+                "Y": 30,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-red-02.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienRed3",
+                "X": 100,
+                "Y": 30,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-red-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow5",
+                "Y": 60,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow6",
+                "X": 40,
+                "Y": 60,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow7",
+                "X": 80,
+                "Y": 60,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-02.png"
+              },
+              {
+                "Type": "Image",
+                "Name": "alienYellow8",
+                "X": 120,
+                "Y": 60,
+                "Width": 20,
+                "Height": 20,
+                "RelativeFilename": "enemy-yellow-01.png"
+              }
+            ]
+          },
+          {
+            "Type": "Container",
+            "Name": "cntResult",
+            "Width": 240,
+            "Height": 320,
+            "Visible": false,
+            "Components": [
+              {
+                "Type": "Box",
+                "Name": "shadowBg",
+                "Width": 240,
+                "Height": 320,
+                "Alpha": 180
+              },
+              {
+                "Type": "TextArea",
+                "Name": "txtResultTitle",
+                "X": 20,
+                "Y": 65,
+                "Width": 200,
+                "Height": 40,
+                "TextId": "GameOverText",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255
+                }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "txtFinalScore",
+                "X": 20,
+                "Y": 115,
+                "Width": 200,
+                "Height": 30,
+                "TextId": "__SingleUse_J5PT",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "Wildcard1": {
+                  "TextId": "__SingleUse_0QHT",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "btnRestart",
+                "X": 33,
+                "Y": 165,
+                "Width": 175,
+                "Height": 50,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_action.png",
+                "TextId": "__SingleUse_TU8E",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\small_round_action.json"
+              },
+              {
+                "Type": "ButtonWithLabel",
+                "Name": "btnQuit",
+                "X": 33,
+                "Y": 230,
+                "Width": 175,
+                "Height": 50,
+                "Pressed": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_pressed.png",
+                "Released": "__generated\\alternate_theme_images_widgets_button_regular_height_50_small_round_action.png",
+                "TextId": "__SingleUse_VCB2",
+                "ReleasedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "PressedColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextRotation": "0",
+                "Preset": "alternate_theme\\presets\\button\\regular\\height_50\\small_round_action.json"
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnRestart"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "restartGame"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnQuit"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "StartScreen"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "SpaceInvaderSTM32",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "StartScreen",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../gcc/Makefile flash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32F4",
+    "SubFamily": "STM32F429/439",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m4",
+    "ProjectFile": "../STM32F429I_DISCO_REV_D01.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts"
+    ]
+  },
+  "Version": "4.24.1",
+  "CreatedBy": "4.24.1"
+}

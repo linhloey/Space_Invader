@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.24.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1" />
+    <TextGroup Id="Unsorted">
+      <Text Id="VictoryText" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">YOU WIN </Translation>
+      </Text>
+      <Text Id="GameOverText" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">GAME OVER&#10;</Translation>
+      </Text>
+      <Text Id="__SingleUse_VCB2" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">QUIT</Translation>
+      </Text>
+      <Text Id="__SingleUse_TU8E" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">RESTART</Translation>
+      </Text>
+      <Text Id="__SingleUse_0QHT" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">00000</Translation>
+      </Text>
+      <Text Id="__SingleUse_J5PT" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">SCORE: &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_7W9I" Alignment="Left" TypographyId="size17">
+        <Translation Language="GB">00000</Translation>
+      </Text>
+      <Text Id="__SingleUse_SKAJ" Alignment="Left" TypographyId="size17">
+        <Translation Language="GB">SCORE: &lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SUY1" Alignment="Center" TypographyId="size17">
+        <Translation Language="GB">START</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Large" Font="verdanab.ttf" Size="21" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="Small" Font="verdana.ttf" Size="10" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+    <Typography Id="size17" Font="verdana.ttf" Size="17" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
+  </Typographies>
+</TextDatabase>
